@@ -1,0 +1,11 @@
+# Treat ML model files as binary assets
+*.onnx binary
+*.pt binary
+
+# Keep generated screenshots as binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+
+# Do not let vendored ONNX Runtime dominate GitHub language statistics
+onnxruntime-linux-x64-*/** linguist-vendored
